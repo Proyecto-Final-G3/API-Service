@@ -1,0 +1,4 @@
+fastapi==0.95.2
+uvicorn[standard]==0.21.1
+psycopg2-binary==2.9.6
+pandas==2.1.3
